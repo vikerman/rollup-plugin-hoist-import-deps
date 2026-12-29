@@ -30,6 +30,11 @@
   dependencies:
     arrify "^1.0.1"
 
+"@isaacs/nonrecursive-glob-match@^1.1.14":
+  version "1.1.14"
+  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz#9e00a89a7b2e5a6c961d438708c6bee4e174cee9"
+  integrity sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==
+
 "@nodelib/fs.scandir@2.1.3":
   version "2.1.3"
   resolved "https://registry.yarnpkg.com/@nodelib/fs.scandir/-/fs.scandir-2.1.3.tgz#3a582bdb53804c6ba6d146579c46e52130cf4a3b"
@@ -263,6 +268,11 @@ balanced-match@^1.0.0:
   resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-1.0.0.tgz#89b4d199ab2bee49de164ea02b89ce462d71b767"
   integrity sha1-ibTRmasr7kneFk6gK4nORi1xt2c=
 
+balanced-match@^4.0.2:
+  version "4.0.4"
+  resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-4.0.4.tgz#bfb10662feed8196a2c62e7c68e17720c274179a"
+  integrity sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==
+
 base64-js@^1.3.1:
   version "1.5.1"
   resolved "https://registry.yarnpkg.com/base64-js/-/base64-js-1.5.1.tgz#1b1b440160a5bf7ad40b650f095963481903930a"
@@ -308,6 +318,13 @@ brace-expansion@^1.1.7:
   dependencies:
     balanced-match "^1.0.0"
     concat-map "0.0.1"
+
+brace-expansion@^5.1.6:
+  version "5.1.6"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.6.tgz#a02ee8a59184a210f9af961ee23db89191a1e107"
+  integrity sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==
+  dependencies:
+    balanced-match "^4.0.2"
 
 braces@^3.0.1, braces@~3.0.2:
   version "3.0.2"
@@ -1022,6 +1039,14 @@ glob-parent@^5.1.0, glob-parent@~5.1.0:
   dependencies:
     is-glob "^4.0.1"
 
+glob@^15.0.19:
+  version "15.0.19"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.19.tgz#843ee653240f21f2c4fb10143e9a9fd53ec9a255"
+  integrity sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==
+  dependencies:
+    minimatch "^11.0.30"
+    path-scurry "^4.1.8"
+
 glob@^7.0.0, glob@^7.1.3:
   version "7.1.6"
   resolved "https://registry.yarnpkg.com/glob/-/glob-7.1.6.tgz#141f33b81a7c2492e125594307480c46679278a6"
@@ -1670,6 +1695,14 @@ min-indent@^1.0.0:
   resolved "https://registry.yarnpkg.com/min-indent/-/min-indent-1.0.0.tgz#cfc45c37e9ec0d8f0a0ec3dd4ef7f7c3abe39256"
   integrity sha1-z8RcN+nsDY8KDsPdTvf3w6vjklY=
 
+minimatch@^11.0.30:
+  version "11.0.30"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.30.tgz#fc3c690b9071ef321f575a4abf7f2b5e0b3e27e6"
+  integrity sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==
+  dependencies:
+    "@isaacs/nonrecursive-glob-match" "^1.1.14"
+    brace-expansion "^5.1.6"
+
 minimatch@^3.0.4:
   version "3.0.4"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.0.4.tgz#5166e286457f03306064be5497e8dbb0c3d32083"
@@ -1873,6 +1906,11 @@ p-try@^2.0.0:
   resolved "https://registry.yarnpkg.com/p-try/-/p-try-2.2.0.tgz#cb2868540e313d61de58fafbe35ce9004d5540e6"
   integrity sha512-R4nPAVTAU0B9D35/Gk3uJf/7XYbQcyohSKdvAxIRSNghFl4e71hVoGnBNQz9cWaXxO2I10KTC+3jMdvvoKw6dQ==
 
+package-json-from-dist@^1.0.1:
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/package-json-from-dist/-/package-json-from-dist-1.0.1.tgz#4f1471a010827a86f94cfd9b0727e36d267de505"
+  integrity sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==
+
 package-json@^6.3.0:
   version "6.5.0"
   resolved "https://registry.yarnpkg.com/package-json/-/package-json-6.5.0.tgz#6feedaca35e75725876d0b0e64974697fed145b0"
@@ -1944,6 +1982,11 @@ path-parse@^1.0.6:
   version "1.0.6"
   resolved "https://registry.yarnpkg.com/path-parse/-/path-parse-1.0.6.tgz#d62dbb5679405d72c4737ec58600e9ddcf06d24c"
   integrity sha512-GSmOT2EbHrINBf9SR7CDELwlJ8AENk3Qn7OikK4nFYAu3Ote2+JYNVvkpAEQm3/TLNEJFD/xZJjzyxg3KBWOzw==
+
+path-scurry@^4.1.8:
+  version "4.1.8"
+  resolved "https://registry.yarnpkg.com/path-scurry/-/path-scurry-4.1.8.tgz#d8f4b39a092bc8dbd3000c635a2fbb56bbf20464"
+  integrity sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==
 
 path-type@^1.0.0:
   version "1.1.0"
@@ -2263,7 +2306,15 @@ reusify@^1.0.4:
   resolved "https://registry.yarnpkg.com/reusify/-/reusify-1.0.4.tgz#90da382b1e126efc02146e90845a88db12925d76"
   integrity sha512-U9nH88a3fc/ekCF1l0/UP1IosiuIjyTh7hBvXVMHYgVcfGvt897Xguj2UOLDeI5BG2m7/uwyaLVT6fbtCwTyzw==
 
-rimraf@3.0.2, rimraf@^3.0.0, rimraf@^3.0.2:
+rimraf@6.1.7:
+  version "6.1.7"
+  resolved "https://registry.yarnpkg.com/rimraf/-/rimraf-6.1.7.tgz#b22ddc693ad67a0f2ff7f86d1bc094719fb0270e"
+  integrity sha512-8teZyUZp1sTo/leSqn0t5ok9SxRS7Lxrdsu5J0fwu5jw4kOyzYV1LOAkO+CqmEuwvVxJPBwYsq2FCM3SiehO3w==
+  dependencies:
+    glob "^15.0.19"
+    package-json-from-dist "^1.0.1"
+
+rimraf@^3.0.0, rimraf@^3.0.2:
   version "3.0.2"
   resolved "https://registry.yarnpkg.com/rimraf/-/rimraf-3.0.2.tgz#f1a5402ba6220ad52cc1282bac1ae3aa49fd061a"
   integrity sha512-JZkJMZkAGFFPP2YqXZXPbMlMBgsxzE8ILs4lMIX/2o0L9UBw9O/Y3o6wFw/i9YLapcUJWwqbi3kdxIPdC62TIA==
